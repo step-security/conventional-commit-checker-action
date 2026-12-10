@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "agenthunt/conventional-commit-checker-action",
+    "synced_tag": "v2.0.1",
+    "synced_commit": "f1823f632e95a64547566dcd2c7da920e67117ad",
+    "archived": false
+  }
+}
